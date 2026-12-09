@@ -1,20 +1,20 @@
 {
-  "name": "setuptools_rust",
-  "package": "setuptools-rust",
-  "version": "1.0.0",
-  "title": "مكتبة setuptools_rust — مكتبة setuptools_rust للغة APL للغة APL",
-  "description": "مكتبة setuptools_rust للغة APL. كلمات عربية للغة APL تلف حزمة setuptools_rust.",
-  "entry": "setuptools_rust_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "setuptools-rust"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "setuptools_rust"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-setuptools_rust"
+ "name": "setuptools_rust",
+ "package": "setuptools-rust",
+ "version": "1.0.0",
+ "title": "مكتبة setuptools_rust للغة APL",
+ "description": "مكتبة setuptools_rust للغة APL. كلمات عربية للغة APL تلف حزمة setuptools_rust.",
+ "entry": "setuptools_rust_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "setuptools-rust"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "setuptools_rust"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-setuptools_rust"
 }
