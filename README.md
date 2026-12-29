@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة setuptools_rust للغة APL
 
 مكتبة setuptools_rust للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `setuptools_rust`.
